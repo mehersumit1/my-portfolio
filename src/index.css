@@ -1,0 +1,14 @@
+@import "tailwindcss";
+@theme { --font-sans: Inter, system-ui, sans-serif; --font-display: "Space Grotesk", system-ui, sans-serif; }
+html { scroll-behavior: smooth; }
+body { background:#07080f; color:#a9adc1; font-family:var(--font-sans); overflow-x:hidden; }
+h1,h2,h3 { font-family:var(--font-display); color:#fff; letter-spacing:-.02em; }
+section { scroll-margin-top:4rem; }
+.grid-bg { background-image:linear-gradient(#ffffff0a 1px,transparent 1px),linear-gradient(90deg,#ffffff0a 1px,transparent 1px); background-size:56px 56px; mask-image:radial-gradient(circle at 50% 30%,#000,transparent 75%); }
+.glow { position:absolute; border-radius:50%; filter:blur(100px); opacity:.35; animation:drift 14s ease-in-out infinite alternate; }
+@keyframes drift { to { transform:translate(80px,50px) scale(1.15); } }
+.card { border:1px solid #ffffff17; background:linear-gradient(150deg,#ffffff0d,#ffffff03); border-radius:1.25rem; transition:border-color .3s; }
+.card:hover { border-color:#7c5cff80; }
+.field { width:100%; border:1px solid #ffffff1f; background:#ffffff08; border-radius:.75rem; padding:.8rem 1rem; color:#fff; }
+:focus-visible { outline:2px solid #67e8f9; outline-offset:3px; }
+@media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } .glow { animation:none; } }
